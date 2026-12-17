@@ -1,0 +1,369 @@
+{
+  "download_hosting_backup": {
+    "service_id": 7,
+    "url": "https://lk.casperlab.ru/api/hosting/7/backups/demo.2026-01-01.tar/file?expires=1700000000&signature=0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "download_site_export": {
+    "service_id": 7,
+    "url": "https://lk.casperlab.ru/api/hosting/7/exports/2/files/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa?expires=1700000000&signature=0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "download_database_dump": {
+    "service_id": 7,
+    "url": "https://lk.casperlab.ru/api/hosting/7/database-dumps/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa?expires=1700000000&signature=0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "hosting_info": {
+    "service_id": 7
+  },
+  "reset_hosting_password": {
+    "service_id": 7
+  },
+  "hosting_plans": {
+    "service_id": 7
+  },
+  "change_hosting_plan": {
+    "service_id": 7,
+    "product_id": 3
+  },
+  "hosting_domains": {
+    "service_id": 7
+  },
+  "add_hosting_domain": {
+    "service_id": 7,
+    "domain": "example.org"
+  },
+  "delete_hosting_domain": {
+    "service_id": 7,
+    "domain": "example.org"
+  },
+  "add_alias": {
+    "service_id": 7,
+    "domain": "example.org",
+    "alias": "www.example.org"
+  },
+  "delete_alias": {
+    "service_id": 7,
+    "domain": "example.org",
+    "alias": "www.example.org"
+  },
+  "issue_hosting_ssl": {
+    "service_id": 7,
+    "domain": "example.org"
+  },
+  "remove_hosting_ssl": {
+    "service_id": 7,
+    "domain": "example.org"
+  },
+  "domain_logs": {
+    "service_id": 7,
+    "domain": "example.org"
+  },
+  "hosting_apps": {
+    "service_id": 7
+  },
+  "hosting_app_catalog": {
+    "service_id": 7
+  },
+  "check_app_updates": {
+    "service_id": 7,
+    "app_id": 2
+  },
+  "update_hosting_app": {
+    "service_id": 7,
+    "app_id": 2
+  },
+  "hosting_app_login": {
+    "service_id": 7,
+    "app_id": 2
+  },
+  "install_hosting_app": {
+    "service_id": 7,
+    "domain": "example.org",
+    "app": "wordpress"
+  },
+  "change_php": {
+    "service_id": 7,
+    "domain": "example.org",
+    "template": "PHP-8_3"
+  },
+  "add_ftp": {
+    "service_id": 7,
+    "domain": "example.org",
+    "username": "demo",
+    "password": "<from vault>"
+  },
+  "ftp_password": {
+    "service_id": 7,
+    "domain": "example.org",
+    "ftp_user": "demo",
+    "password": "<from vault>"
+  },
+  "delete_ftp": {
+    "service_id": 7,
+    "domain": "example.org",
+    "ftp_user": "demo"
+  },
+  "list_cron": {
+    "service_id": 7
+  },
+  "add_cron": {
+    "service_id": 7,
+    "min": "0",
+    "hour": "3",
+    "day": "*",
+    "month": "*",
+    "wday": "*",
+    "command": "date"
+  },
+  "delete_cron": {
+    "service_id": 7,
+    "job": "1"
+  },
+  "hosting_backups": {
+    "service_id": 7
+  },
+  "create_hosting_backup": {
+    "service_id": 7
+  },
+  "restore_hosting_backup": {
+    "service_id": 7,
+    "backup": "demo.2026-01-01.tar",
+    "web": [
+      "example.org"
+    ],
+    "db": false,
+    "mail": false,
+    "cron": false,
+    "dns": false
+  },
+  "prepare_hosting_backup": {
+    "service_id": 7,
+    "backup": "demo.2026-01-01.tar"
+  },
+  "delete_hosting_backup": {
+    "service_id": 7,
+    "backup": "demo.2026-01-01.tar"
+  },
+  "get_web": {
+    "service_id": 7,
+    "domain": "example.org"
+  },
+  "update_web": {
+    "service_id": 7,
+    "domain": "example.org",
+    "ssl_force": true
+  },
+  "purge_cache": {
+    "service_id": 7,
+    "domain": "example.org"
+  },
+  "update_web_stats": {
+    "service_id": 7,
+    "domain": "example.org",
+    "enabled": false
+  },
+  "get_git": {
+    "service_id": 7,
+    "domain": "example.org"
+  },
+  "configure_git": {
+    "service_id": 7,
+    "domain": "example.org",
+    "repo_url": "https://github.com/example/site.git",
+    "branch": "main"
+  },
+  "deploy_git": {
+    "service_id": 7,
+    "domain": "example.org"
+  },
+  "delete_git": {
+    "service_id": 7,
+    "domain": "example.org"
+  },
+  "add_http_auth": {
+    "service_id": 7,
+    "domain": "example.org",
+    "user": "demo",
+    "password": "<from vault>"
+  },
+  "delete_http_auth": {
+    "service_id": 7,
+    "domain": "example.org",
+    "user": "demo"
+  },
+  "set_catchall": {
+    "service_id": 7,
+    "domain": "example.org",
+    "email": "admin@example.org"
+  },
+  "mail_protection": {
+    "service_id": 7,
+    "domain": "example.org",
+    "antispam": true
+  },
+  "php_settings": {
+    "service_id": 7,
+    "domain": "example.org"
+  },
+  "update_php_settings": {
+    "service_id": 7,
+    "domain": "example.org",
+    "memory_limit_mb": 128,
+    "upload_max_mb": null,
+    "max_execution_time": 60,
+    "max_input_vars": 2000,
+    "display_errors": false
+  },
+  "error_pages": {
+    "service_id": 7,
+    "domain": "example.org"
+  },
+  "update_error_page": {
+    "service_id": 7,
+    "domain": "example.org",
+    "page": "404",
+    "content": "Hello"
+  },
+  "dump_database": {
+    "service_id": 7,
+    "database": "demo"
+  },
+  "phpmyadmin": {
+    "service_id": 7,
+    "database": "demo"
+  },
+  "hosting_ssh_keys": {
+    "service_id": 7
+  },
+  "set_hosting_ssh": {
+    "service_id": 7,
+    "console": true
+  },
+  "add_hosting_ssh_key": {
+    "service_id": 7,
+    "key": "<public SSH key>"
+  },
+  "delete_hosting_ssh_key": {
+    "service_id": 7,
+    "key_ref": "demo@example.org"
+  },
+  "hosting_addons": {
+    "service_id": 7
+  },
+  "update_hosting_addons": {
+    "service_id": 7,
+    "disk": 1
+  },
+  "hosting_stats": {
+    "service_id": 7
+  },
+  "hosting_security": {
+    "service_id": 7
+  },
+  "scan_hosting": {
+    "service_id": 7
+  },
+  "ignore_finding": {
+    "service_id": 7,
+    "sha1": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+  },
+  "delete_finding": {
+    "service_id": 7,
+    "sha1": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+  },
+  "list_stagings": {
+    "service_id": 7
+  },
+  "preview_staging": {
+    "service_id": 7,
+    "domain": "example.org"
+  },
+  "create_staging": {
+    "service_id": 7,
+    "domain": "example.org",
+    "mode": "files"
+  },
+  "delete_staging": {
+    "service_id": 7,
+    "staging_id": 2
+  },
+  "list_site_copies": {
+    "service_id": 7
+  },
+  "preview_site_copy": {
+    "service_id": 7,
+    "domain": "example.org"
+  },
+  "copy_site": {
+    "service_id": 7,
+    "domain": "example.org",
+    "target": "copy.example.org"
+  },
+  "delete_site_copy": {
+    "service_id": 7,
+    "copy_id": 2
+  },
+  "list_site_exports": {
+    "service_id": 7
+  },
+  "export_site": {
+    "service_id": 7,
+    "domain": "example.org"
+  },
+  "delete_site_export": {
+    "service_id": 7,
+    "export_id": 2
+  },
+  "list_files": {
+    "service_id": 7
+  },
+  "read_file": {
+    "service_id": 7,
+    "path": "web/example.org/public_html/index.html"
+  },
+  "write_file": {
+    "service_id": 7,
+    "path": "web/example.org/public_html/index.html",
+    "content": "Hello"
+  },
+  "upload_files": {
+    "service_id": 7,
+    "path": "web/example.org/public_html",
+    "files": [
+      {
+        "name": "demo.txt",
+        "base64": "SGVsbG8="
+      }
+    ]
+  },
+  "download_file": {
+    "service_id": 7,
+    "path": "web/example.org/public_html/index.html"
+  },
+  "make_directory": {
+    "service_id": 7,
+    "path": "web/example.org/public_html",
+    "name": "demo"
+  },
+  "rename_file": {
+    "service_id": 7,
+    "path": "web/example.org/public_html/index.html",
+    "name": "demo"
+  },
+  "chmod_file": {
+    "service_id": 7,
+    "path": "web/example.org/public_html/index.html",
+    "mode": "644"
+  },
+  "extract_archive": {
+    "service_id": 7,
+    "path": "web/example.org/public_html/site.zip"
+  },
+  "delete_file": {
+    "service_id": 7,
+    "path": "web/example.org/public_html/index.html"
+  },
+  "mail_dns": {
+    "service_id": 7,
+    "domain": "example.org"
+  }
+}

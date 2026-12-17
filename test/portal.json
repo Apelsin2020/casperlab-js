@@ -1,0 +1,174 @@
+{
+  "service_statistics": {},
+  "storage_password": {
+    "reset": false,
+    "service_id": 7
+  },
+  "get_monitor": {
+    "service_id": 7
+  },
+  "update_monitor": {
+    "interval_minutes": 5,
+    "paused": false,
+    "keyword": "Welcome",
+    "service_id": 7
+  },
+  "check_monitor": {
+    "service_id": 7
+  },
+  "dashboard_statistics": {},
+  "dashboard_services": {},
+  "dns_info": {},
+  "transfer_domain": {
+    "name": "example.org",
+    "authinfo": "<transfer-code>",
+    "expected_price": 1000,
+    "domain_contact_id": 7
+  },
+  "set_nameservers": {
+    "nameservers": [
+      "ns1.example.org",
+      "ns2.example.org"
+    ],
+    "domain_id": 7
+  },
+  "domain_hosting": {
+    "domain_id": 7
+  },
+  "attach_domain_hosting": {
+    "domain_id": 7,
+    "service_id": 7
+  },
+  "detach_domain_hosting": {
+    "domain_id": 7
+  },
+  "set_domain_lock": {
+    "locked": true,
+    "domain_id": 7
+  },
+  "set_domain_privacy": {
+    "enabled": true,
+    "domain_id": 7
+  },
+  "get_dnssec": {
+    "domain_id": 7
+  },
+  "set_dnssec": {
+    "enabled": true,
+    "domain_id": 7
+  },
+  "set_domain_contact": {
+    "domain_id": 7,
+    "domain_contact_id": 7
+  },
+  "domain_forwarding": {
+    "domain_id": 7
+  },
+  "set_domain_forward": {
+    "target_url": "https://example.org/",
+    "code": 302,
+    "domain_id": 7
+  },
+  "delete_domain_forward": {
+    "domain_id": 7
+  },
+  "set_mail_forwards": {
+    "aliases": [
+      {
+        "alias": "info",
+        "targets": [
+          "user@example.org"
+        ]
+      }
+    ],
+    "domain_id": 7
+  },
+  "delete_mail_forwards": {
+    "domain_id": 7
+  },
+  "get_domain_contact": {
+    "contact_id": 7
+  },
+  "transaction_statistics": {},
+  "spend_report": {
+    "months": 3,
+    "group": "category"
+  },
+  "download_spend": {
+    "months": 3
+  },
+  "billing_profiles": {},
+  "create_invoice": {
+    "amount": 1000,
+    "billing_profile_id": 7
+  },
+  "merge_invoices": {
+    "invoice_ids": [
+      7,
+      8
+    ]
+  },
+  "pay_invoice": {
+    "payment_method": "bank_transfer",
+    "invoice_id": 7,
+    "billing_profile_id": 7
+  },
+  "download_invoice": {
+    "invoice_id": 7
+  },
+  "invoice_status": {
+    "invoice_id": 7
+  },
+  "delete_invoice": {
+    "invoice_id": 7
+  },
+  "invoice_link": {
+    "invoice_id": 7
+  },
+  "send_invoice": {
+    "email": "billing@example.org",
+    "invoice_id": 7
+  },
+  "list_documents": {},
+  "download_act": {
+    "month": "2026-10"
+  },
+  "download_reconciliation": {
+    "from": "2026-10-01",
+    "to": "2026-10-31"
+  },
+  "download_transactions": {
+    "from": "2026-10-01"
+  },
+  "chat_presence": {},
+  "get_chat": {},
+  "send_chat": {
+    "message": "Example question"
+  },
+  "close_chat": {},
+  "request_callback": {
+    "phone": "+12025550123"
+  },
+  "unread_tickets": {},
+  "vote_message": {
+    "vote": -1,
+    "ticket_id": 7,
+    "message_id": 7
+  },
+  "download_attachment": {
+    "filename": "abcdef1234567_\u043e\u0442\u0447\u0451\u0442 01.pdf",
+    "ticket_id": 7,
+    "message_id": 7
+  },
+  "migration_sources": {},
+  "create_migration": {
+    "sites": "example.org",
+    "source": "archive"
+  },
+  "download_ssl": {
+    "certificate_id": 7
+  },
+  "webhook_secret": {
+    "webhook_id": 7
+  }
+}
